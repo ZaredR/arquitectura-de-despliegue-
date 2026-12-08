@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: quarkus-app
-          image: <tu-usuario-dockerhub>/catalog-service:1.0.0
+          image: zaredr/catalog-service:1.0.0
           ports:
             - containerPort: 8080
               name: http
